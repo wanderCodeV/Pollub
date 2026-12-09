@@ -8,10 +8,10 @@ Rozwiązania zadań laboratoryjnych z przedmiotu **Zaawansowane programowanie ob
 2. **Laboratorium 2** `📅16.10.2026` – Wielokrotne wykorzystanie kodu. Polimorfizm dynamiczny (metody wirtualne).
 3. **Laboratorium 3** `📅24 & 30.10.2026` – Wielokrotne wykorzystanie kodu. Polimorfizm statyczny (szablony funkcji i klas).
 4. **Laboratorium 4** `📅06 & 20.11.2026` – STL. Kontenery sekwencyjne.
-5. **Laboratorium 5** – STL. Kontenery asocjacyjne.
-6. **Laboratorium 6** – Programowanie generyczne z wykorzystaniem biblioteki Boost.
+5. **Laboratorium 5** `📅27.11.2026` – STL. Kontenery asocjacyjne.
+6. **Laboratorium 6** `📅04.12.2026` – Programowanie generyczne z wykorzystaniem biblioteki Boost.
 7. **Laboratorium 7** – Programowanie generyczne z wykorzystaniem biblioteki Qt.
-8. **Laboratorium 8** `📅11.12.2026` – Kolokwium 1.
+8. **Laboratorium 8** `📅18.12.2026` – Kolokwium 1.
 9. **Laboratorium 9** – Obsługa WE/WY. Obsługa błędów i wyjątków.
 10. **Laboratorium 10** – Klasa string i elementy bibliotek STL i Boost. Wyrażenia regularne.
 11. **Laboratorium 11** – Zarządzanie pamięcią. Stosowanie inteligentnych wskaźników.
