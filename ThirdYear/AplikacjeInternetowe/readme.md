@@ -9,9 +9,9 @@ Rozwiązania zadań laboratoryjnych z przedmiotu **Programowanie aplikacji inter
 3. **Laboratorium 3** `📅27.10.2026` – Praca z plikami i katalogami.
 4. **Laboratorium 4** `📅04.11.2026` – Filtry i walidacja danych.
 5. **Laboratorium 5** `📅13.10.2026` – Projektowanie oraz tworzenie klas dla zadanego problemu. Praca z plikami XML i JSON.
-6. **Laboratorium 6** `📅18.11.2026` – Praca z danymi w PHP i MySQL. Realizacja klasy do obsługi bazy danych w oparciu o rozszerzenie mysqli lub PDO. Stworzenie prostej aplikacji typu CRUD.
-7. **Laboratorium 7** – Implementacja mechanizmu sesji w aplikacjach PHP. Zastosowanie ciasteczek.
-8. **Laboratorium 8** – Obsługa rejestracji i logowania użytkownika.
+6. **Laboratorium 6** `📅25.11.2026` – Praca z danymi w PHP i MySQL. Realizacja klasy do obsługi bazy danych w oparciu o rozszerzenie mysqli lub PDO. Stworzenie prostej aplikacji typu CRUD.
+7. **Laboratorium 7** `📅02.12.2026` – Implementacja mechanizmu sesji w aplikacjach PHP. Zastosowanie ciasteczek.
+8. **Laboratorium 8** `📅09.12.2026` – Obsługa rejestracji i logowania użytkownika.
 9. **Laboratorium 9** – Implementacja mechanizmów zabezpieczeń przed popularnymi atakami na aplikacje internetowe.
 10. **Laboratorium 10** – Modułowy szablon strony w oparciu o definicję klasy zarządzającej wyglądem strony.
 11. **Laboratorium 11** – Asynchroniczna transmisja danych z serwera z wykorzystaniem PHP, AJAX i jQuery.
