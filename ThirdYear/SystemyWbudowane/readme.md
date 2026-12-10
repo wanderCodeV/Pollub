@@ -11,3 +11,4 @@ Rozwiązania zadań laboratoryjnych z przedmiotu **Systemy wbudowane** (Politech
 5. **Kolokwium** `📅20.11.2026`
 6. **Laboratorium 4** `📅27.11.2026` – Program wbudowany dla układu SAM7 (AT91SAM7X256 / Olimex SAM7-EX256). Praca w środowisku Rowley CrossWorks for ARM.
 7. **Laboratorium 5** `📅04.12.2026` – Obsługa układów We/Wy i konfiguracja modułu PIO w mikrokontrolerze AT91SAM7X256 (adresowanie bezpośrednie oraz przez adres bazowy).
+8. **Laboratorium 6** `📅11.12.2026` - Obsługa układów peryferyjnych: przyciski (`SW1`, `SW2`), cyfrowy joystick (5-kierunkowy) oraz wyświetlacz LCD.
