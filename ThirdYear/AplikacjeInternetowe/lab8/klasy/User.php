@@ -89,7 +89,12 @@ class User
     public function saveDB($db)
     {
         $sql = "INSERT INTO users VALUES (NULL, '$this->userName', '$this->fullName', '$this->email', '$this->passwd', '$this->status', '$this->date')";
-        return $db->insert($sql);
+
+        try {
+            return $db->insert($sql);
+        } catch (mysqli_sql_exception $e) {
+            return false;
+        }
     }
 
     public static function getAllUsersFromDB($db)

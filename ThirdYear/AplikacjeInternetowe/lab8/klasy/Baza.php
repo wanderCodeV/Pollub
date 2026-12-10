@@ -1,9 +1,9 @@
 <?php
 class Baza
 {
-    private $mysqli;
+    private ?mysqli $mysqli;
 
-    public function __construct($serwer, $user, $pass, $baza)
+    public function __construct(string $serwer, string $user, string $pass, string $baza)
     {
         $this->mysqli = new mysqli($serwer, $user, $pass, $baza);
         if ($this->mysqli->connect_errno) {
@@ -19,13 +19,13 @@ class Baza
         $this->mysqli->close();
     }
 
-    public function select($sql, $pola)
+    public function select(string $sql, array $pola)
     {
         $tresc = "";
         if ($result = $this->mysqli->query($sql)) {
             $ilepol = count($pola);
             $ile = $result->num_rows;
-            $tresc .= "<table><tbody>";
+            $tresc .= "<table border='1'><tbody>";
             while ($row = $result->fetch_object()) {
                 $tresc .= "<tr>";
                 for ($i = 0; $i < $ilepol; $i++) {
@@ -40,19 +40,19 @@ class Baza
         return $tresc;
     }
 
-    public function delete($sql)
+    public function delete(string $sql)
     {
         if ($this->mysqli->query($sql)) return true;
         else return false;
     }
 
-    public function insert($sql)
+    public function insert(string  $sql)
     {
         if ($this->mysqli->query($sql)) return true;
         else return false;
     }
 
-    public function selectUser($login, $passwd, $tabela)
+    public function selectUser(string $login, string $passwd, string $tabela)
     {
         $id = -1;
         $sql = "SELECT * FROM $tabela WHERE userName='$login'";

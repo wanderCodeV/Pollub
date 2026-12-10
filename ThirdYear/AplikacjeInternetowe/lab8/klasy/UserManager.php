@@ -34,6 +34,7 @@ class UserManager
         $userId = $db->selectUser($login, $passwd, "users");
         if ($userId >= 0) {
             session_start();
+            session_regenerate_id(true);
             $db->delete("DELETE FROM logged_in_users WHERE userId=$userId");
             $sessionId = session_id();
             $date = (new DateTime())->format('Y-m-d H:i:s');
