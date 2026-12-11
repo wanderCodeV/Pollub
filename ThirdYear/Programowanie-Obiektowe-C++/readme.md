@@ -12,7 +12,7 @@ Rozwiązania zadań laboratoryjnych z przedmiotu **Zaawansowane programowanie ob
 6. **Laboratorium 6** `📅04.12.2026` – Programowanie generyczne z wykorzystaniem biblioteki Boost.
 7. **Laboratorium 7** – Programowanie generyczne z wykorzystaniem biblioteki Qt.
 8. **Laboratorium 8** `📅18.12.2026` – Kolokwium 1.
-9. **Laboratorium 9** – Obsługa WE/WY. Obsługa błędów i wyjątków.
+9. **Laboratorium 9** `📅11.12.2026` – Obsługa WE/WY. Obsługa błędów i wyjątków.
 10. **Laboratorium 10** – Klasa string i elementy bibliotek STL i Boost. Wyrażenia regularne.
 11. **Laboratorium 11** – Zarządzanie pamięcią. Stosowanie inteligentnych wskaźników.
 12. **Laboratorium 12** `📅06.11.2026`– Wyrażenia i funkcje lambda. Krotki w C++.
