@@ -1,5 +1,5 @@
 #include <targets/AT91SAM7.h>
-#include "lcd.h"
+#include "pcf8833u8_lcd.h"
 
 #define LCD_BACKLIGHT PIOB_SODR_P20
 #define AUDIO_OUT PIOB_SODR_P19
@@ -36,42 +36,43 @@ int main()
     LCDClearScreen();
     PIOB_SODR |= LCD_BACKLIGHT;
 
+    LCDSetRect(0,0,131,131, FILL,BLACK);
     while (1)
     {
         if ((PIOA_PDSR & JOY_UP) == 0)
         {
-            LCDClearScreen();
-            LCDPutStr("UP", 55, 10, LARGE, WHITE, BLACK);
+            LCDSetRect(0,0,131,131, FILL,BLACK);
+            LCDPutStr("UP", 15, 55, LARGE, RED, BLACK);
             delay(100);
         }
         if ((PIOA_PDSR & JOY_DOWN) == 0)
         {
-            LCDClearScreen();
-            LCDPutStr("DOWN", 45, 105, LARGE, WHITE, BLACK);
+            LCDSetRect(0,0,131,131, FILL,BLACK);
+            LCDPutStr("DOWN",105, 45, LARGE, BLUE, BLACK);
             delay(100);
         }
         if ((PIOA_PDSR & JOY_LEFT) == 0)
         {
-            LCDClearScreen();
-            LCDPutStr("LEFT", 10, 55, LARGE, WHITE, BLACK);
+            LCDSetRect(0,0,131,131, FILL,BLACK);
+            LCDPutStr("LEFT", 55, 10, LARGE, GREEN, BLACK);
             delay(100);
         }
         if ((PIOA_PDSR & JOY_RIGHT) == 0)
         {
-            LCDClearScreen();
-            LCDPutStr("RIGHT", 80, 55, LARGE, WHITE, BLACK);
+            LCDSetRect(0,0,131,131, FILL,BLACK);
+            LCDPutStr("RIGHT", 55, 80, LARGE, YELLOW, BLACK);
             delay(100);
         }
         if ((PIOA_PDSR & JOY_ENTER) == 0)
         {
-            LCDClearScreen();
-            LCDPutStr("ENTER", 45, 55, LARGE, WHITE, BLACK);
+            LCDSetRect(0,0,131,131, FILL,BLACK);
+            LCDPutStr("ENTER", 55, 45, LARGE, WHITE, BLACK);
             delay(100);
         }
         if ((PIOB_PDSR & SW_1) == 0)
         {
-            LCDClearScreen();
-            LCDPutStr("SW1", 10, 105, LARGE, WHITE, BLACK);
+            LCDSetRect(0,0,131,131, FILL,BLACK);
+            LCDPutStr("SW1", 105, 10, LARGE, PINK, BLACK);
             PIOB_SODR |= AUDIO_OUT;
             delay(1);
             PIOB_CODR |= AUDIO_OUT;
@@ -79,8 +80,8 @@ int main()
         }
         if ((PIOB_PDSR & SW_2) == 0)
         {
-            LCDClearScreen();
-            LCDPutStr("SW2", 95, 105, LARGE, WHITE, BLACK);
+            LCDSetRect(0,0,131,131, FILL,BLACK);
+            LCDPutStr("SW2", 105, 95, LARGE, BROWN, BLACK);
             PIOB_SODR |= AUDIO_OUT;
             delay(5);
             PIOB_CODR |= AUDIO_OUT;
